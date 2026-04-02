@@ -1,0 +1,8 @@
+2026-04-02 10:38:26,614 [INFO] Analyzing log file: C:\Users\ebilo\Downloads\cybersecurity_portfolio_\cybersecurity_projects\04_siem_lite\sample_auth.log
+2026-04-02 10:38:26,651 [WARNING] SSH_BRUTE_FORCE | 192.168.1.105 | 5 failed SSH logins
+2026-04-02 10:38:26,658 [WARNING] SQL_INJECTION | unknown | SQLi pattern in log: Dec 10 12:01:00 server sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/bash
+
+2026-04-02 10:38:26,667 [WARNING] SUSPICIOUS_PAYLOAD | unknown | Suspicious pattern: Dec 10 12:01:00 server sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/bash
+
+2026-04-02 10:38:26,681 [INFO] Processed 14 log lines from C:\Users\ebilo\Downloads\cybersecurity_portfolio_\cybersecurity_projects\04_siem_lite\sample_auth.log
+2026-04-02 10:38:26,692 [INFO] Report saved -> report.html

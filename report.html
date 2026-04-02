@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <title>IDS Alert Report</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:monospace;background:#0d1117;color:#c9d1d9;padding:2rem}
+    h1{color:#58a6ff;margin-bottom:.5rem}
+    .meta{color:#8b949e;font-size:.85em;margin-bottom:1.5rem}
+    .summary{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+    .badge{border:1px solid;border-radius:8px;padding:.5rem 1.2rem;
+            display:flex;flex-direction:column;align-items:center;min-width:100px}
+    .badge span{font-size:.75em}
+    .badge strong{font-size:1.6em}
+    table{width:100%;border-collapse:collapse;font-size:.82em}
+    th{background:#161b22;color:#58a6ff;padding:.6rem .5rem;text-align:left}
+    td{padding:.4rem .5rem;border-bottom:1px solid #21262d;vertical-align:top}
+    tr:hover{background:#161b22}
+    .none{color:#2ecc71;font-size:1.1em;margin-top:1rem}
+  </style>
+</head>
+<body>
+  <h1>Intrusion Detection System — Alert Report</h1>
+  <div class='meta'>
+    Generated: 2026-04-02 10:38 |
+    Duration: 0.1s |
+    Total Alerts: 3
+  </div>
+  <div class='summary'><div class='badge' style='border-color:#8e44ad'><span style='color:#8e44ad'>CRITICAL</span><strong>0</strong></div><div class='badge' style='border-color:#e74c3c'><span style='color:#e74c3c'>HIGH</span><strong>3</strong></div><div class='badge' style='border-color:#e67e22'><span style='color:#e67e22'>MEDIUM</span><strong>0</strong></div><div class='badge' style='border-color:#2ecc71'><span style='color:#2ecc71'>LOW</span><strong>0</strong></div><div class='badge' style='border-color:#3498db'><span style='color:#3498db'>INFO</span><strong>0</strong></div></div>
+  
+  <table>
+    <thead><tr>
+      <th>Time</th><th>Severity</th><th>Rule</th>
+      <th>Source IP</th><th>Detail</th>
+    </tr></thead>
+    <tbody><tr><td>2026-04-02T10:38:26</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>SSH_BRUTE_FORCE</td><td>192.168.1.105</td><td style='word-break:break-all'>5 failed SSH logins</td></tr>
+<tr><td>2026-04-02T10:38:26</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>SQL_INJECTION</td><td>unknown</td><td style='word-break:break-all'>SQLi pattern in log: Dec 10 12:01:00 server sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/bash
+</td></tr>
+<tr><td>2026-04-02T10:38:26</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>SUSPICIOUS_PAYLOAD</td><td>unknown</td><td style='word-break:break-all'>Suspicious pattern: Dec 10 12:01:00 server sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/bash
+</td></tr>
+</tbody>
+  </table>
+</body>
+</html>
